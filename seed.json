@@ -1,0 +1,689 @@
+[
+ {
+  "subtopics": [],
+  "constraints": [],
+  "input_format": "",
+  "output_format": "",
+  "examples": [],
+  "starter_code": "",
+  "time_limit_seconds": 300,
+  "marks_total": 1,
+  "tags": [
+   "indexing"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": null,
+  "id": "q-arrays-mcq-last-index",
+  "mode": "mcq",
+  "topic": "arrays",
+  "difficulty": 1,
+  "title": "Last index of an array",
+  "statement": "In a zero-indexed array that holds n elements, which index holds the last element?",
+  "options": [
+   {
+    "id": "a",
+    "text": "n"
+   },
+   {
+    "id": "b",
+    "text": "n - 1"
+   },
+   {
+    "id": "c",
+    "text": "n + 1"
+   },
+   {
+    "id": "d",
+    "text": "1"
+   }
+  ],
+  "answer_key": {
+   "correct_option_id": "b",
+   "explanations": {
+    "a": "Index n is one past the end: valid indexes run from 0 to n - 1.",
+    "b": "Counting starts at 0, so n elements occupy indexes 0 through n - 1.",
+    "c": "n + 1 is even further past the end of the array.",
+    "d": "Index 1 is the second element, not the last, unless n is 2."
+   }
+  }
+ },
+ {
+  "subtopics": [],
+  "constraints": [],
+  "input_format": "",
+  "output_format": "",
+  "examples": [],
+  "starter_code": "",
+  "time_limit_seconds": 300,
+  "marks_total": 1,
+  "tags": [
+   "big-o"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": null,
+  "id": "q-complexity-mcq-single-loop",
+  "mode": "mcq",
+  "topic": "complexity-analysis",
+  "difficulty": 2,
+  "title": "Cost of one loop",
+  "statement": "A single loop visits each of the n elements of an array exactly once and does constant work per element. What is its time complexity?",
+  "options": [
+   {
+    "id": "a",
+    "text": "O(1)"
+   },
+   {
+    "id": "b",
+    "text": "O(log n)"
+   },
+   {
+    "id": "c",
+    "text": "O(n)"
+   },
+   {
+    "id": "d",
+    "text": "O(n^2)"
+   }
+  ],
+  "answer_key": {
+   "correct_option_id": "c",
+   "explanations": {
+    "a": "O(1) would mean the work does not grow with n, but every element is visited.",
+    "b": "O(log n) needs the problem to shrink each step, as in binary search.",
+    "c": "n visits at constant cost each is n units of work, so O(n).",
+    "d": "O(n^2) needs a loop nested inside another loop over the same data."
+   }
+  }
+ },
+ {
+  "subtopics": [],
+  "constraints": [],
+  "input_format": "",
+  "output_format": "",
+  "examples": [],
+  "starter_code": "",
+  "time_limit_seconds": 300,
+  "marks_total": 1,
+  "tags": [
+   "boolean-logic"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": null,
+  "id": "q-conditionals-mcq-range",
+  "mode": "mcq",
+  "topic": "conditionals",
+  "difficulty": 1,
+  "title": "Both conditions at once",
+  "statement": "Which value of x makes the condition (x > 2 AND x < 6) true?",
+  "options": [
+   {
+    "id": "a",
+    "text": "2"
+   },
+   {
+    "id": "b",
+    "text": "4"
+   },
+   {
+    "id": "c",
+    "text": "6"
+   },
+   {
+    "id": "d",
+    "text": "7"
+   }
+  ],
+  "answer_key": {
+   "correct_option_id": "b",
+   "explanations": {
+    "a": "2 is not greater than 2, so the first part fails.",
+    "b": "4 is greater than 2 and less than 6, so both parts hold.",
+    "c": "6 is not less than 6, so the second part fails.",
+    "d": "7 is greater than 2 but not less than 6."
+   }
+  }
+ },
+ {
+  "subtopics": [
+   "traversal",
+   "maximum_element"
+  ],
+  "constraints": [
+   "The array contains at least one element.",
+   "Values fit in a 32-bit signed integer."
+  ],
+  "input_format": "First line: n. Second line: n integers separated by spaces.",
+  "output_format": "Print the largest integer.",
+  "examples": [
+   {
+    "input": "5\n2 8 1 4 6",
+    "output": "8",
+    "explanation": "8 is the largest value."
+   }
+  ],
+  "starter_code": {
+   "python": "n = int(input())\nnums = list(map(int, input().split()))\n# your code here\n",
+   "javascript": "const lines = require('fs').readFileSync(0, 'utf8').split('\\n');\nconst n = parseInt(lines[0]);\nconst nums = lines[1].split(' ').map(Number);\n// your code here\n",
+   "cpp": "#include <iostream>\n#include <vector>\nint main() {\n    int n;\n    std::cin >> n;\n    std::vector<int> nums(n);\n    for (int &x : nums) std::cin >> x;\n    // your code here\n    return 0;\n}\n",
+   "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt();\n        int[] nums = new int[n];\n        for (int i = 0; i < n; i++) nums[i] = in.nextInt();\n        // your code here\n    }\n}\n"
+  },
+  "time_limit_seconds": 900,
+  "marks_total": 5,
+  "tags": [
+   "array",
+   "iteration"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": null,
+  "id": "q-arrays-largest-element",
+  "mode": "live_coding",
+  "topic": "arrays",
+  "difficulty": 2,
+  "title": "Find the largest element",
+  "statement": "Write a program that reads an array and prints its largest value.",
+  "tests": [
+   {
+    "name": "sample",
+    "input": "5\n2 8 1 4 6",
+    "expected": "8",
+    "group": "basic"
+   },
+   {
+    "name": "sorted",
+    "input": "4\n1 2 3 4",
+    "expected": "4",
+    "group": "basic"
+   },
+   {
+    "name": "negatives",
+    "input": "3\n-5 -2 -9",
+    "expected": "-2",
+    "group": "edge"
+   },
+   {
+    "name": "single",
+    "input": "1\n7",
+    "expected": "7",
+    "group": "edge",
+    "hidden": true
+   },
+   {
+    "name": "duplicates",
+    "input": "5\n3 9 9 1 9",
+    "expected": "9",
+    "group": "edge",
+    "hidden": true
+   },
+   {
+    "name": "max-first",
+    "input": "4\n10 3 2 1",
+    "expected": "10",
+    "group": "edge",
+    "hidden": true
+   }
+  ],
+  "reference_solutions": {
+   "python": "n = int(input())\nnums = list(map(int, input().split()))\nprint(max(nums))\n",
+   "javascript": "const l = require('fs').readFileSync(0,'utf8').split('\\n');\nconsole.log(Math.max(...l[1].split(' ').map(Number)));\n",
+   "cpp": "#include <iostream>\n#include <climits>\n#include <algorithm>\nint main(){int n;std::cin>>n;int m=INT_MIN,x;while(n--){std::cin>>x;m=std::max(m,x);}std::cout<<m<<std::endl;}\n",
+   "java": "import java.util.*;\npublic class Main{public static void main(String[] a){Scanner s=new Scanner(System.in);int n=s.nextInt();int m=Integer.MIN_VALUE;while(n-->0)m=Math.max(m,s.nextInt());System.out.println(m);}}\n"
+  },
+  "answer_key": {
+   "rubric_notes": "Logic: scans every element, correct update rule. Edge: negative-only arrays (initialising the maximum to 0 is the classic bug) and n = 1."
+  }
+ },
+ {
+  "subtopics": [
+   "traversal"
+  ],
+  "constraints": [
+   "The line has at least one character and at most 1000 characters."
+  ],
+  "input_format": "One line of text.",
+  "output_format": "The same text, reversed.",
+  "examples": [
+   {
+    "input": "hello",
+    "output": "olleh",
+    "explanation": "Characters appear in the opposite order."
+   }
+  ],
+  "starter_code": {
+   "python": "s = input()\n# your code here\n",
+   "javascript": "const s = require('fs').readFileSync(0,'utf8').split('\\n')[0];\n// your code here\n",
+   "cpp": "#include <iostream>\n#include <string>\nint main() {\n    std::string s;\n    std::getline(std::cin, s);\n    // your code here\n    return 0;\n}\n",
+   "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        String s = in.nextLine();\n        // your code here\n    }\n}\n"
+  },
+  "time_limit_seconds": 600,
+  "marks_total": 5,
+  "tags": [
+   "string"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": null,
+  "id": "q-strings-reverse",
+  "mode": "live_coding",
+  "topic": "strings",
+  "difficulty": 1,
+  "title": "Reverse a line",
+  "statement": "Read one line of text and print it reversed.",
+  "tests": [
+   {
+    "name": "sample",
+    "input": "hello",
+    "expected": "olleh",
+    "group": "basic"
+   },
+   {
+    "name": "palindrome",
+    "input": "level",
+    "expected": "level",
+    "group": "basic"
+   },
+   {
+    "name": "spaces",
+    "input": "a b  c",
+    "expected": "c  b a",
+    "group": "edge"
+   },
+   {
+    "name": "single",
+    "input": "x",
+    "expected": "x",
+    "group": "edge",
+    "hidden": true
+   },
+   {
+    "name": "digits",
+    "input": "12345",
+    "expected": "54321",
+    "group": "basic",
+    "hidden": true
+   }
+  ],
+  "reference_solutions": {
+   "python": "print(input()[::-1])\n",
+   "javascript": "const s=require('fs').readFileSync(0,'utf8').split('\\n')[0];console.log(s.split('').reverse().join(''));\n"
+  },
+  "answer_key": {
+   "rubric_notes": "Logic: reverses all characters, keeps spaces. Edge: single character and repeated spaces."
+  }
+ },
+ {
+  "subtopics": [],
+  "constraints": [
+   "1 <= n <= 1000."
+  ],
+  "input_format": "First line: n. Second line: n integers.",
+  "output_format": "Print one integer: the sum of the even values (0 if none).",
+  "examples": [
+   {
+    "input": "5\n1 2 3 4 5",
+    "output": "6",
+    "explanation": "2 + 4 = 6."
+   }
+  ],
+  "starter_code": {
+   "python": "n = int(input())\nnums = list(map(int, input().split()))\n# your code here\n",
+   "javascript": "const lines = require('fs').readFileSync(0, 'utf8').split('\\n');\nconst n = parseInt(lines[0]);\nconst nums = lines[1].split(' ').map(Number);\n// your code here\n",
+   "cpp": "#include <iostream>\n#include <vector>\nint main() {\n    int n;\n    std::cin >> n;\n    std::vector<int> nums(n);\n    for (int &x : nums) std::cin >> x;\n    // your code here\n    return 0;\n}\n",
+   "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt();\n        int[] nums = new int[n];\n        for (int i = 0; i < n; i++) nums[i] = in.nextInt();\n        // your code here\n    }\n}\n"
+  },
+  "time_limit_seconds": 600,
+  "marks_total": 5,
+  "tags": [
+   "loop",
+   "conditional"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": null,
+  "id": "q-loops-sum-even",
+  "mode": "live_coding",
+  "topic": "loops",
+  "difficulty": 1,
+  "title": "Sum of the even numbers",
+  "statement": "Read n integers and print the sum of those that are even.",
+  "tests": [
+   {
+    "name": "sample",
+    "input": "5\n1 2 3 4 5",
+    "expected": "6",
+    "group": "basic"
+   },
+   {
+    "name": "all-even",
+    "input": "3\n2 4 6",
+    "expected": "12",
+    "group": "basic"
+   },
+   {
+    "name": "none-even",
+    "input": "3\n1 3 5",
+    "expected": "0",
+    "group": "edge"
+   },
+   {
+    "name": "negatives",
+    "input": "4\n-2 -3 4 -6",
+    "expected": "-4",
+    "group": "edge",
+    "hidden": true
+   },
+   {
+    "name": "zero",
+    "input": "2\n0 5",
+    "expected": "0",
+    "group": "edge",
+    "hidden": true
+   }
+  ],
+  "reference_solutions": {
+   "python": "n=int(input())\nprint(sum(x for x in map(int,input().split()) if x%2==0))\n"
+  },
+  "answer_key": {
+   "rubric_notes": "Edge: negative evens (in some languages -3 % 2 is -1, not 1), zero, no even values."
+  }
+ },
+ {
+  "subtopics": [],
+  "constraints": [
+   "1 <= n <= 1000."
+  ],
+  "input_format": "First line: n. Second line: n integers.",
+  "output_format": "The second largest distinct integer, or -1.",
+  "examples": [
+   {
+    "input": "5\n4 9 9 2 7",
+    "output": "7",
+    "explanation": "Distinct values are 9, 7, 4, 2; the second largest is 7."
+   }
+  ],
+  "starter_code": {
+   "python": "n = int(input())\nnums = list(map(int, input().split()))\n# your code here\n",
+   "javascript": "const lines = require('fs').readFileSync(0, 'utf8').split('\\n');\nconst n = parseInt(lines[0]);\nconst nums = lines[1].split(' ').map(Number);\n// your code here\n",
+   "cpp": "#include <iostream>\n#include <vector>\nint main() {\n    int n;\n    std::cin >> n;\n    std::vector<int> nums(n);\n    for (int &x : nums) std::cin >> x;\n    // your code here\n    return 0;\n}\n",
+   "java": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt();\n        int[] nums = new int[n];\n        for (int i = 0; i < n; i++) nums[i] = in.nextInt();\n        // your code here\n    }\n}\n"
+  },
+  "time_limit_seconds": 900,
+  "marks_total": 5,
+  "tags": [
+   "array",
+   "edge-cases"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": null,
+  "id": "q-arrays-second-largest",
+  "mode": "live_coding",
+  "topic": "arrays",
+  "difficulty": 3,
+  "title": "Second largest distinct value",
+  "statement": "Print the second largest DISTINCT value in the array, or -1 if there is none.",
+  "tests": [
+   {
+    "name": "sample",
+    "input": "5\n4 9 9 2 7",
+    "expected": "7",
+    "group": "basic"
+   },
+   {
+    "name": "ascending",
+    "input": "4\n1 2 3 4",
+    "expected": "3",
+    "group": "basic"
+   },
+   {
+    "name": "all-equal",
+    "input": "3\n5 5 5",
+    "expected": "-1",
+    "group": "edge"
+   },
+   {
+    "name": "single",
+    "input": "1\n9",
+    "expected": "-1",
+    "group": "edge",
+    "hidden": true
+   },
+   {
+    "name": "negatives",
+    "input": "4\n-1 -5 -1 -3",
+    "expected": "-3",
+    "group": "edge",
+    "hidden": true
+   },
+   {
+    "name": "two-values",
+    "input": "2\n8 3",
+    "expected": "3",
+    "group": "basic",
+    "hidden": true
+   }
+  ],
+  "reference_solutions": {
+   "python": "n=int(input())\nv=sorted(set(map(int,input().split())),reverse=True)\nprint(v[1] if len(v)>1 else -1)\n"
+  },
+  "answer_key": {
+   "rubric_notes": "The trap is duplicates of the maximum. Edge: all equal, n = 1, negatives."
+  }
+ },
+ {
+  "subtopics": [],
+  "constraints": [],
+  "input_format": "First line: n. Second line: n integers.",
+  "output_format": "The largest integer.",
+  "examples": [
+   {
+    "input": "5\n2 8 1 4 6",
+    "output": "8",
+    "explanation": "Expected behaviour."
+   }
+  ],
+  "starter_code": "n = int(input())\nnums = list(map(int, input().split()))\nbest = 0\nfor x in nums:\n    if x > best:\n        best = x\nprint(best)\n",
+  "time_limit_seconds": 600,
+  "marks_total": 5,
+  "tags": [
+   "debugging",
+   "initialisation"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": "python",
+  "id": "q-arrays-debug-max",
+  "mode": "debugging",
+  "topic": "arrays",
+  "difficulty": 2,
+  "title": "Why does the maximum come out wrong?",
+  "statement": "This program should print the largest value of the array, but it gives wrong answers on some inputs. Find the defect and submit corrected code.",
+  "code": "n = int(input())\nnums = list(map(int, input().split()))\nbest = 0\nfor x in nums:\n    if x > best:\n        best = x\nprint(best)\n",
+  "tests": [
+   {
+    "name": "sample",
+    "input": "5\n2 8 1 4 6",
+    "expected": "8",
+    "group": "basic"
+   },
+   {
+    "name": "sorted",
+    "input": "4\n1 2 3 4",
+    "expected": "4",
+    "group": "basic"
+   },
+   {
+    "name": "negatives",
+    "input": "3\n-5 -2 -9",
+    "expected": "-2",
+    "group": "edge"
+   },
+   {
+    "name": "single",
+    "input": "1\n7",
+    "expected": "7",
+    "group": "edge",
+    "hidden": true
+   },
+   {
+    "name": "duplicates",
+    "input": "5\n3 9 9 1 9",
+    "expected": "9",
+    "group": "edge",
+    "hidden": true
+   },
+   {
+    "name": "max-first",
+    "input": "4\n10 3 2 1",
+    "expected": "10",
+    "group": "edge",
+    "hidden": true
+   }
+  ],
+  "reference_solutions": {
+   "python": "n = int(input())\nnums = list(map(int, input().split()))\nbest = nums[0]\nfor x in nums:\n    if x > best:\n        best = x\nprint(best)\n"
+  },
+  "answer_key": {
+   "defect": "best starts at 0, so an array of only negative numbers prints 0. Initialise from the first element (or negative infinity).",
+   "rubric_notes": "Root cause is the initial value, not the loop or the comparison."
+  }
+ },
+ {
+  "subtopics": [],
+  "constraints": [],
+  "input_format": "",
+  "output_format": "",
+  "examples": [],
+  "starter_code": "",
+  "time_limit_seconds": 300,
+  "marks_total": 2,
+  "tags": [
+   "trace",
+   "range"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": "python",
+  "id": "q-loops-predict-python",
+  "mode": "output_prediction",
+  "topic": "loops",
+  "difficulty": 1,
+  "title": "Trace the running total",
+  "statement": "What exactly does this program print? Give the output line by line.",
+  "code": "total = 0\nfor i in range(1, 5):\n    total += i\n    if i % 2 == 0:\n        print(total)\nprint(\"done\", total)\n",
+  "answer_key": {
+   "expected_output": "3\n10\ndone 10",
+   "explanation": "range(1, 5) gives 1..4. The total is 1, 3, 6, 10 after each step; it prints after the even i values (2 and 4): 3 and 10. Then the final line prints done 10."
+  }
+ },
+ {
+  "subtopics": [],
+  "constraints": [],
+  "input_format": "",
+  "output_format": "",
+  "examples": [],
+  "starter_code": "",
+  "time_limit_seconds": 300,
+  "marks_total": 2,
+  "tags": [
+   "integer-division"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": "cpp",
+  "id": "q-ints-predict-cpp",
+  "mode": "output_prediction",
+  "topic": "variables-and-types",
+  "difficulty": 2,
+  "title": "Integer versus floating division",
+  "statement": "What exactly does this C++ program print?",
+  "code": "#include <iostream>\nint main() {\n    int a = 7, b = 2;\n    std::cout << a / b << \" \" << a % b << \" \" << (double)a / b << std::endl;\n}\n",
+  "answer_key": {
+   "expected_output": "3 1 3.5",
+   "explanation": "a / b is integer division (3). a % b is the remainder (1). Casting a to double first makes the division floating point (3.5)."
+  }
+ },
+ {
+  "subtopics": [],
+  "constraints": [],
+  "input_format": "",
+  "output_format": "",
+  "examples": [],
+  "starter_code": "",
+  "time_limit_seconds": 600,
+  "marks_total": 10,
+  "tags": [
+   "interview",
+   "trade-offs"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": null,
+  "id": "q-arrays-interview-duplicates",
+  "mode": "technical_interview",
+  "topic": "arrays",
+  "difficulty": 2,
+  "title": "Detect duplicates",
+  "statement": "You are given an array of integers. Explain how you would check whether any value appears twice, and compare at least two approaches. Then say how your choice changes if memory is very tight.",
+  "answer_key": {
+   "key_points": [
+    "Brute force: compare every pair, O(n^2) time, O(1) extra space",
+    "Hash set: one pass, O(n) time, O(n) extra space",
+    "Sorting first: O(n log n) time, then compare neighbours; little extra space if sorting in place",
+    "States the trade-off between time and memory and picks an approach with a reason"
+   ],
+   "follow_ups": [
+    "What changes if the values are known to be between 1 and n?",
+    "How would you return the duplicate values as well?"
+   ],
+   "misconceptions": [
+    "Believes a nested loop is always required",
+    "Ignores the memory cost of a hash set"
+   ],
+   "rubric": {
+    "correctness": 3,
+    "clarity": 2,
+    "reasoning": 2,
+    "trade_offs": 2,
+    "communication": 1
+   }
+  }
+ },
+ {
+  "subtopics": [],
+  "constraints": [],
+  "input_format": "",
+  "output_format": "",
+  "examples": [],
+  "starter_code": "",
+  "time_limit_seconds": 300,
+  "marks_total": 3,
+  "tags": [
+   "assignment"
+  ],
+  "version": 1,
+  "source": "bank",
+  "language": null,
+  "id": "q-variables-concept",
+  "mode": "concept_practice",
+  "topic": "variables-and-types",
+  "difficulty": 1,
+  "title": "What is a variable?",
+  "explanation": "A variable is a named place in memory that holds a value your program can read and change. Assigning a new value replaces the old one: after x = 3 and then x = 8, x holds 8 and the 3 is gone.",
+  "statement": "In your own words: what happens to the old value when you assign a new value to a variable? Give a tiny example.",
+  "answer_key": {
+   "key_points": [
+    "The old value is overwritten/replaced",
+    "The variable keeps its name and now holds the new value",
+    "Gives a correct example such as x = 3 then x = 8"
+   ],
+   "misconceptions": [
+    "Thinks the variable keeps both values",
+    "Thinks assignment creates a new variable with the same name"
+   ]
+  }
+ }
+]

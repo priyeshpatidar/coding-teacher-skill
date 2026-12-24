@@ -1,0 +1,6 @@
+{
+  "name": "adaptive-coding-teacher",
+  "description": "An adaptive programming tutor for C++, Python, Java and JavaScript: eight practice modes, hint-first teaching, real code execution, levels, XP, a personal scoreboard, topic mastery and spaced revision.",
+  "version": "1.0.0",
+  "keywords": ["education", "programming", "tutor", "practice", "interview", "learning"]
+}
